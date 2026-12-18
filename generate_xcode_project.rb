@@ -43,6 +43,8 @@ ios_target.build_configurations.each do |config|
   config.build_settings['PRODUCT_BUNDLE_IDENTIFIER'] = "com.air.#{project_name}"
   config.build_settings['PRODUCT_NAME'] = 'AuraFish'
   config.build_settings['GENERATE_INFOPLIST_FILE'] = 'YES'
+  config.build_settings['INFOPLIST_KEY_UILaunchScreen_Generation'] = 'YES'
+  config.build_settings['INFOPLIST_KEY_UIRequiresFullScreen'] = 'YES'
   config.build_settings['INFOPLIST_KEY_UIRequiredDeviceCapabilities'] = 'arm64' # Correct for iOS
   config.build_settings['SWIFT_VERSION'] = '5.0'
   config.build_settings['TARGETED_DEVICE_FAMILY'] = '1,2' # iPhone & iPad
@@ -52,9 +54,13 @@ ios_target.build_configurations.each do |config|
   config.build_settings['SDKROOT'] = 'iphoneos' # Force iOS SDK
   config.build_settings['SUPPORTED_PLATFORMS'] = 'iphoneos iphonesimulator' # Set iOS platforms
   config.build_settings['MARKETING_VERSION'] = '1.0.0'
-  config.build_settings['CURRENT_PROJECT_VERSION'] = '5'
+  config.build_settings['CURRENT_PROJECT_VERSION'] = '6'
+  config.build_settings['DEVELOPMENT_TEAM'] = 'Q9YC9DLD52'
+  config.build_settings['CODE_SIGN_STYLE'] = 'Automatic'
   config.build_settings['ASSETCATALOG_COMPILER_APPICON_NAME'] = 'AppIcon'
+  config.build_settings['ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME'] = 'AccentColor'
   config.build_settings['INFOPLIST_KEY_CFBundleIconName'] = 'AppIcon'
+  config.build_settings['INFOPLIST_KEY_ITSAppUsesNonExemptEncryption'] = 'NO'
 end
 
 # 7. Set up Build Settings for the Watch Target (Properly prefixed by Parent's Bundle ID!)
@@ -72,16 +78,30 @@ watch_target.build_configurations.each do |config|
   config.build_settings['INFOPLIST_KEY_ITSAppUsesNonExemptEncryption'] = 'NO'
   config.build_settings['SWIFT_VERSION'] = '5.0'
   config.build_settings['TARGETED_DEVICE_FAMILY'] = '4' # Apple Watch
-  config.build_settings['DEVELOPMENT_TEAM'] = ''
+  config.build_settings['DEVELOPMENT_TEAM'] = 'Q9YC9DLD52'
+  config.build_settings['CODE_SIGN_STYLE'] = 'Automatic'
   config.build_settings['ASSETCATALOG_COMPILER_APPICON_NAME'] = 'WatchAppIcon'
+  config.build_settings['ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME'] = 'AccentColor'
   config.build_settings['MARKETING_VERSION'] = '1.0.0'
-  config.build_settings['CURRENT_PROJECT_VERSION'] = '5'
+  config.build_settings['CURRENT_PROJECT_VERSION'] = '6'
   config.build_settings['ONLY_ACTIVE_ARCH'] = 'YES'
   config.build_settings['SKIP_INSTALL'] = 'YES' # The watch target is nested, so skip independent install!
   config.build_settings['WATCHOS_DEPLOYMENT_TARGET'] = '10.0'
   config.build_settings['SDKROOT'] = 'watchos' # Force watchOS SDK
   config.build_settings['SUPPORTED_PLATFORMS'] = 'watchos watchsimulator' # Set watchOS platforms
 end
+
+# Set TargetAttributes for Xcode Signing & Capabilities UI
+project.root_object.attributes['TargetAttributes'] = {
+  ios_target.uuid => {
+    'DevelopmentTeam' => 'Q9YC9DLD52',
+    'ProvisioningStyle' => 'Automatic'
+  },
+  watch_target.uuid => {
+    'DevelopmentTeam' => 'Q9YC9DLD52',
+    'ProvisioningStyle' => 'Automatic'
+  }
+}
 
 # 8. Embed the Watch App inside the iOS App's bundle (Required by Apple and Simulator installer)
 ios_target.add_dependency(watch_target)

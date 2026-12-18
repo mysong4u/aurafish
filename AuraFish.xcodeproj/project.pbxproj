@@ -7,36 +7,36 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1B0415215CF6DA638C2EA6B4 /* AuraFishApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CF9921032765F9DE25407DA /* AuraFishApp.swift */; };
-		1D6EB5AE1440F1CCC3A6B573 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7C1A83AC69FDA3B79D353C18 /* Assets.xcassets */; };
-		2F3FA44A10CC48C16FE2E925 /* AuraFish Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 99BF32B9E46D3BD7F75D3E15 /* AuraFish Watch App.app */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
-		414657168397F3B63FB9BBED /* FishState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97405A36E3E400EE87E9A43C /* FishState.swift */; };
-		5BA44D6698FC18965F17EC89 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 22D355C32419A7E21C567726 /* Assets.xcassets */; };
-		A6CBE0A26DC5288048F8CC61 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EB7F4533678B1FC30DB1ED16 /* Foundation.framework */; };
-		A941604D0009E1F0A91E6426 /* AuraFishiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC30683D02C8EB364F399BE9 /* AuraFishiOSApp.swift */; };
-		C2422CC4733F9BB88ABB5BAB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EDC0C2A949AFD2A76714E9D5 /* Foundation.framework */; };
-		DE25C3B9970FE1013F647A94 /* MainFishView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12F2BFD258FD0F75C4BCE6B5 /* MainFishView.swift */; };
-		F15CCCBAAB8C5FA67CC80CD4 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0737DE7DC82694CFFE981BE7 /* NotificationManager.swift */; };
+		02F8A0DBC0D0C3AA1B64377F /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50CCB0CE08A89C7D61B2C6F5 /* NotificationManager.swift */; };
+		0B40569DA919B5D333B995A9 /* MainFishView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D51BC89620397CF5081C252 /* MainFishView.swift */; };
+		2E20C95F58F65B8B081DD096 /* AuraFishiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C77B0E82F7CEC308F6C6CFE /* AuraFishiOSApp.swift */; };
+		5496A38B5ABABC437D0B526B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 787CA711A49BCC1A9B2C6C4B /* Foundation.framework */; };
+		629693A4C852556C75D86291 /* AuraFishApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D23C03DE3738897DB4591B1D /* AuraFishApp.swift */; };
+		728980862864D160A07DD929 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A24EEE497740AFE46469516C /* Foundation.framework */; };
+		8608B1A69BAFB87E615E9832 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4E787FDF8082AE9C4834027A /* Assets.xcassets */; };
+		DEDF9237863380293D83F292 /* AuraFish Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 9CE5667E6019E85821C1CEA8 /* AuraFish Watch App.app */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
+		E87288F44190C09B532221DE /* FishState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48B50630F4E32E82A8388039 /* FishState.swift */; };
+		EF538051705C46CB99CE4AB3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C8DD2DC25A21C2436D70EB98 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		648A0D39D97E7B863D255350 /* PBXContainerItemProxy */ = {
+		2D874B75AEE5B27E3A7F367D /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = B1BD6282125927B14ECE4018 /* Project object */;
+			containerPortal = D3879A64A82AAB6341FE4E2D /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 5AA86FBE7512FD26B6815114;
+			remoteGlobalIDString = 50445E4FB4DDCCAF7041C992;
 			remoteInfo = "AuraFish Watch App";
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		0139AFDE25AEC0F280329F63 /* Embed Watch Content */ = {
+		030F53E5AFA721CACDBDAE08 /* Embed Watch Content */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 16;
 			files = (
-				2F3FA44A10CC48C16FE2E925 /* AuraFish Watch App.app in Embed Watch Content */,
+				DEDF9237863380293D83F292 /* AuraFish Watch App.app in Embed Watch Content */,
 			);
 			name = "Embed Watch Content";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -44,125 +44,107 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		0737DE7DC82694CFFE981BE7 /* NotificationManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NotificationManager.swift; path = Services/NotificationManager.swift; sourceTree = "<group>"; };
-		12F2BFD258FD0F75C4BCE6B5 /* MainFishView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MainFishView.swift; path = Views/MainFishView.swift; sourceTree = "<group>"; };
-		1CF9921032765F9DE25407DA /* AuraFishApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuraFishApp.swift; sourceTree = "<group>"; };
-		22D355C32419A7E21C567726 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		7C1A83AC69FDA3B79D353C18 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		97405A36E3E400EE87E9A43C /* FishState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FishState.swift; path = Models/FishState.swift; sourceTree = "<group>"; };
-		99BF32B9E46D3BD7F75D3E15 /* AuraFish Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AuraFish Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		A739BB84E72C5CA00F08B45B /* AuraFish.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AuraFish.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		DC30683D02C8EB364F399BE9 /* AuraFishiOSApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuraFishiOSApp.swift; sourceTree = "<group>"; };
-		EB7F4533678B1FC30DB1ED16 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		EDC0C2A949AFD2A76714E9D5 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS11.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		48B50630F4E32E82A8388039 /* FishState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FishState.swift; path = Models/FishState.swift; sourceTree = "<group>"; };
+		4E787FDF8082AE9C4834027A /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		50CCB0CE08A89C7D61B2C6F5 /* NotificationManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NotificationManager.swift; path = Services/NotificationManager.swift; sourceTree = "<group>"; };
+		6D51BC89620397CF5081C252 /* MainFishView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MainFishView.swift; path = Views/MainFishView.swift; sourceTree = "<group>"; };
+		787CA711A49BCC1A9B2C6C4B /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS11.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		7C77B0E82F7CEC308F6C6CFE /* AuraFishiOSApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuraFishiOSApp.swift; sourceTree = "<group>"; };
+		939202AFAB60B857152A612F /* AuraFish.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AuraFish.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9CE5667E6019E85821C1CEA8 /* AuraFish Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AuraFish Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A24EEE497740AFE46469516C /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		C8DD2DC25A21C2436D70EB98 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D23C03DE3738897DB4591B1D /* AuraFishApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AuraFishApp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		1B9137D05384DCFA2986A652 /* Frameworks */ = {
+		8C3F1574CA1052392B1E2DF8 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A6CBE0A26DC5288048F8CC61 /* Foundation.framework in Frameworks */,
+				5496A38B5ABABC437D0B526B /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		50CB4E076AA4AB215B3ED205 /* Frameworks */ = {
+		CE0B027D5CF0323537034795 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C2422CC4733F9BB88ABB5BAB /* Foundation.framework in Frameworks */,
+				728980862864D160A07DD929 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0CDE7D28A5B492816294C2D1 /* Sources */ = {
+		0AB6F087F6CA0CD5F75B2191 /* watchOS */ = {
 			isa = PBXGroup;
 			children = (
-				1CF9921032765F9DE25407DA /* AuraFishApp.swift */,
-				DC30683D02C8EB364F399BE9 /* AuraFishiOSApp.swift */,
-				97405A36E3E400EE87E9A43C /* FishState.swift */,
-				0737DE7DC82694CFFE981BE7 /* NotificationManager.swift */,
-				12F2BFD258FD0F75C4BCE6B5 /* MainFishView.swift */,
-				22D355C32419A7E21C567726 /* Assets.xcassets */,
-				7C1A83AC69FDA3B79D353C18 /* Assets.xcassets */,
-			);
-			path = Sources;
-			sourceTree = "<group>";
-		};
-		2FB71155EF20D58A3839A989 /* iOS */ = {
-			isa = PBXGroup;
-			children = (
-				EB7F4533678B1FC30DB1ED16 /* Foundation.framework */,
-			);
-			name = iOS;
-			sourceTree = "<group>";
-		};
-		61A4C558AC049EDA8991AF31 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				2FB71155EF20D58A3839A989 /* iOS */,
-				64948C3E0A83AC5DDA96EE1F /* watchOS */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		64948C3E0A83AC5DDA96EE1F /* watchOS */ = {
-			isa = PBXGroup;
-			children = (
-				EDC0C2A949AFD2A76714E9D5 /* Foundation.framework */,
+				787CA711A49BCC1A9B2C6C4B /* Foundation.framework */,
 			);
 			name = watchOS;
 			sourceTree = "<group>";
 		};
-		A4EAC5D9CB6C70E34C839071 /* Products */ = {
+		11C3347255E0F93D290CCBED /* iOS */ = {
 			isa = PBXGroup;
 			children = (
-				A739BB84E72C5CA00F08B45B /* AuraFish.app */,
-				99BF32B9E46D3BD7F75D3E15 /* AuraFish Watch App.app */,
+				A24EEE497740AFE46469516C /* Foundation.framework */,
 			);
-			name = Products;
+			name = iOS;
 			sourceTree = "<group>";
 		};
-		DF4097231569FCB6ABA4DDC4 = {
+		12E33EE01BDF94F589F0EC29 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
-				A4EAC5D9CB6C70E34C839071 /* Products */,
-				61A4C558AC049EDA8991AF31 /* Frameworks */,
-				0CDE7D28A5B492816294C2D1 /* Sources */,
+				D23C03DE3738897DB4591B1D /* AuraFishApp.swift */,
+				7C77B0E82F7CEC308F6C6CFE /* AuraFishiOSApp.swift */,
+				48B50630F4E32E82A8388039 /* FishState.swift */,
+				50CCB0CE08A89C7D61B2C6F5 /* NotificationManager.swift */,
+				6D51BC89620397CF5081C252 /* MainFishView.swift */,
+				4E787FDF8082AE9C4834027A /* Assets.xcassets */,
+				C8DD2DC25A21C2436D70EB98 /* Assets.xcassets */,
 			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		4769BAE3B7617DA236D363C1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				11C3347255E0F93D290CCBED /* iOS */,
+				0AB6F087F6CA0CD5F75B2191 /* watchOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B4AD13A000B71F58716F5956 = {
+			isa = PBXGroup;
+			children = (
+				DDF8284F851341BA3055DA84 /* Products */,
+				4769BAE3B7617DA236D363C1 /* Frameworks */,
+				12E33EE01BDF94F589F0EC29 /* Sources */,
+			);
+			sourceTree = "<group>";
+		};
+		DDF8284F851341BA3055DA84 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				939202AFAB60B857152A612F /* AuraFish.app */,
+				9CE5667E6019E85821C1CEA8 /* AuraFish Watch App.app */,
+			);
+			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		1DD66212F3CF1BCC884FE863 /* AuraFish */ = {
+		50445E4FB4DDCCAF7041C992 /* AuraFish Watch App */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 496212E1366513139B6DF0C5 /* Build configuration list for PBXNativeTarget "AuraFish" */;
+			buildConfigurationList = 112CC01F2F489C5F8FC9DE00 /* Build configuration list for PBXNativeTarget "AuraFish Watch App" */;
 			buildPhases = (
-				77416E0BEEC7413A76097546 /* Sources */,
-				1B9137D05384DCFA2986A652 /* Frameworks */,
-				859CB7BC4A08516476D8AB83 /* Resources */,
-				0139AFDE25AEC0F280329F63 /* Embed Watch Content */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				8DC1DDE6C1E41D953BEF3975 /* PBXTargetDependency */,
-			);
-			name = AuraFish;
-			productName = AuraFish;
-			productReference = A739BB84E72C5CA00F08B45B /* AuraFish.app */;
-			productType = "com.apple.product-type.application";
-		};
-		5AA86FBE7512FD26B6815114 /* AuraFish Watch App */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = CB796AF081B24773FEE9453F /* Build configuration list for PBXNativeTarget "AuraFish Watch App" */;
-			buildPhases = (
-				08847C1B87924EB7E139BD99 /* Sources */,
-				50CB4E076AA4AB215B3ED205 /* Frameworks */,
-				807AC2F711A57539881ED7DE /* Resources */,
+				C38126796F3B94DCED1DD363 /* Sources */,
+				8C3F1574CA1052392B1E2DF8 /* Frameworks */,
+				AB6481F713C415798A552A3A /* Resources */,
 			);
 			buildRules = (
 			);
@@ -170,27 +152,48 @@
 			);
 			name = "AuraFish Watch App";
 			productName = "AuraFish Watch App";
-			productReference = 99BF32B9E46D3BD7F75D3E15 /* AuraFish Watch App.app */;
+			productReference = 9CE5667E6019E85821C1CEA8 /* AuraFish Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EADBD475F3CD07EC3FA93F11 /* AuraFish */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B0029426B7CC2C6E872FA6B2 /* Build configuration list for PBXNativeTarget "AuraFish" */;
+			buildPhases = (
+				15143EDB560320CF5C484810 /* Sources */,
+				CE0B027D5CF0323537034795 /* Frameworks */,
+				504F3E1BDAC303079C34BCFF /* Resources */,
+				030F53E5AFA721CACDBDAE08 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				48B58868D075A8660D3F2E7A /* PBXTargetDependency */,
+			);
+			name = AuraFish;
+			productName = AuraFish;
+			productReference = 939202AFAB60B857152A612F /* AuraFish.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		B1BD6282125927B14ECE4018 /* Project object */ = {
+		D3879A64A82AAB6341FE4E2D /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
-					1DD66212F3CF1BCC884FE863 = {
+					50445E4FB4DDCCAF7041C992 = {
 						DevelopmentTeam = Q9YC9DLD52;
+						ProvisioningStyle = Automatic;
 					};
-					5AA86FBE7512FD26B6815114 = {
+					EADBD475F3CD07EC3FA93F11 = {
 						DevelopmentTeam = Q9YC9DLD52;
+						ProvisioningStyle = Automatic;
 					};
 				};
 			};
-			buildConfigurationList = 9D2ABC48808760901BA8AECA /* Build configuration list for PBXProject "AuraFish" */;
+			buildConfigurationList = 65CC036A9A00A94D83A1EBAF /* Build configuration list for PBXProject "AuraFish" */;
 			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -198,74 +201,77 @@
 				en,
 				Base,
 			);
-			mainGroup = DF4097231569FCB6ABA4DDC4;
-			productRefGroup = A4EAC5D9CB6C70E34C839071 /* Products */;
+			mainGroup = B4AD13A000B71F58716F5956;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DDF8284F851341BA3055DA84 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				1DD66212F3CF1BCC884FE863 /* AuraFish */,
-				5AA86FBE7512FD26B6815114 /* AuraFish Watch App */,
+				EADBD475F3CD07EC3FA93F11 /* AuraFish */,
+				50445E4FB4DDCCAF7041C992 /* AuraFish Watch App */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		807AC2F711A57539881ED7DE /* Resources */ = {
+		504F3E1BDAC303079C34BCFF /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1D6EB5AE1440F1CCC3A6B573 /* Assets.xcassets in Resources */,
+				8608B1A69BAFB87E615E9832 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		859CB7BC4A08516476D8AB83 /* Resources */ = {
+		AB6481F713C415798A552A3A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5BA44D6698FC18965F17EC89 /* Assets.xcassets in Resources */,
+				EF538051705C46CB99CE4AB3 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		08847C1B87924EB7E139BD99 /* Sources */ = {
+		15143EDB560320CF5C484810 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1B0415215CF6DA638C2EA6B4 /* AuraFishApp.swift in Sources */,
-				414657168397F3B63FB9BBED /* FishState.swift in Sources */,
-				F15CCCBAAB8C5FA67CC80CD4 /* NotificationManager.swift in Sources */,
-				DE25C3B9970FE1013F647A94 /* MainFishView.swift in Sources */,
+				2E20C95F58F65B8B081DD096 /* AuraFishiOSApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		77416E0BEEC7413A76097546 /* Sources */ = {
+		C38126796F3B94DCED1DD363 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A941604D0009E1F0A91E6426 /* AuraFishiOSApp.swift in Sources */,
+				629693A4C852556C75D86291 /* AuraFishApp.swift in Sources */,
+				E87288F44190C09B532221DE /* FishState.swift in Sources */,
+				02F8A0DBC0D0C3AA1B64377F /* NotificationManager.swift in Sources */,
+				0B40569DA919B5D333B995A9 /* MainFishView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		8DC1DDE6C1E41D953BEF3975 /* PBXTargetDependency */ = {
+		48B58868D075A8660D3F2E7A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "AuraFish Watch App";
-			target = 5AA86FBE7512FD26B6815114 /* AuraFish Watch App */;
-			targetProxy = 648A0D39D97E7B863D255350 /* PBXContainerItemProxy */;
+			target = 50445E4FB4DDCCAF7041C992 /* AuraFish Watch App */;
+			targetProxy = 2D874B75AEE5B27E3A7F367D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		8FE96669C93F232B83FCABB5 /* Debug */ = {
+		0B91060E0B3F8E9FDC872832 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = WatchAppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CURRENT_PROJECT_VERSION = 5;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
 				DEVELOPMENT_TEAM = Q9YC9DLD52;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
@@ -284,17 +290,21 @@
 			};
 			name = Debug;
 		};
-		92A30C39AC909628CACCE01E /* Debug */ = {
+		461EB8B5A0A6A8F51209BE3F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
-				CURRENT_PROJECT_VERSION = 5;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
 				DEVELOPMENT_TEAM = Q9YC9DLD52;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UIRequiredDeviceCapabilities = arm64;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MARKETING_VERSION = 1.0.0;
@@ -306,10 +316,11 @@
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 			};
-			name = Debug;
+			name = Release;
 		};
-		971C3A7F6606727D90D14E09 /* Release */ = {
+		5607FCBD336F30C6021BCB7C /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -357,38 +368,13 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
-		ADC64A36EB86D55417FA161F /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CURRENT_PROJECT_VERSION = 5;
-				DEVELOPMENT_TEAM = Q9YC9DLD52;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleIconName = AppIcon;
-				INFOPLIST_KEY_UIRequiredDeviceCapabilities = arm64;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.0.0;
-				ONLY_ACTIVE_ARCH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = com.air.AuraFish;
-				PRODUCT_NAME = AuraFish;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		B64FA58F5C46C3D55B2CE5A1 /* Debug */ = {
+		7D7BAAAACE391A210F712241 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -449,12 +435,42 @@
 			};
 			name = Debug;
 		};
-		F6861F1FD7C6D1E509F7945D /* Release */ = {
+		BBF0FBB8473EB96D5BC05C65 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				DEVELOPMENT_TEAM = Q9YC9DLD52;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiredDeviceCapabilities = arm64;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.air.AuraFish;
+				PRODUCT_NAME = AuraFish;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C7A505DE9E01BACEBB2FF76D /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = WatchAppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CURRENT_PROJECT_VERSION = 5;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
 				DEVELOPMENT_TEAM = Q9YC9DLD52;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
@@ -477,34 +493,34 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		496212E1366513139B6DF0C5 /* Build configuration list for PBXNativeTarget "AuraFish" */ = {
+		112CC01F2F489C5F8FC9DE00 /* Build configuration list for PBXNativeTarget "AuraFish Watch App" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				ADC64A36EB86D55417FA161F /* Release */,
-				92A30C39AC909628CACCE01E /* Debug */,
+				C7A505DE9E01BACEBB2FF76D /* Release */,
+				0B91060E0B3F8E9FDC872832 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		9D2ABC48808760901BA8AECA /* Build configuration list for PBXProject "AuraFish" */ = {
+		65CC036A9A00A94D83A1EBAF /* Build configuration list for PBXProject "AuraFish" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				B64FA58F5C46C3D55B2CE5A1 /* Debug */,
-				971C3A7F6606727D90D14E09 /* Release */,
+				7D7BAAAACE391A210F712241 /* Debug */,
+				5607FCBD336F30C6021BCB7C /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		CB796AF081B24773FEE9453F /* Build configuration list for PBXNativeTarget "AuraFish Watch App" */ = {
+		B0029426B7CC2C6E872FA6B2 /* Build configuration list for PBXNativeTarget "AuraFish" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				F6861F1FD7C6D1E509F7945D /* Release */,
-				8FE96669C93F232B83FCABB5 /* Debug */,
+				461EB8B5A0A6A8F51209BE3F /* Release */,
+				BBF0FBB8473EB96D5BC05C65 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = B1BD6282125927B14ECE4018 /* Project object */;
+	rootObject = D3879A64A82AAB6341FE4E2D /* Project object */;
 }
